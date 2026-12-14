@@ -3,6 +3,11 @@
   Replace the repository name with your exact GitHub username.
   Only include technologies and project details you have actually used.
 -->
+<div align="center">
+  <img src="./profile-banner.png"
+       width="100%"
+       alt="Md Saif Al Hasan - Profile Banner" />
+</div>
 
 <div align="center">
 
