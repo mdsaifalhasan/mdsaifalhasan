@@ -7,7 +7,7 @@
 <h3 align="center">CSE Undergraduate | Aspiring Software Engineer & AI Engineer</h3>
 
 <p align="center">
-  <a href="(https://saifprotfolio70.netlify.app/)">
+  <a href="https://saifprotfolio70.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/mdsaifalhasan">
